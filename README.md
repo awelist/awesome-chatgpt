@@ -40,6 +40,7 @@ ChatGPT is an AI chatbot developed by OpenAI, based on large language models lik
 
 ## APIs & Wrappers
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** – MIT-licensed self-hosted AI API gateway and token relay written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 - **[OpenAI API](https://platform.openai.com/docs/api-reference/introduction)** – Official API for GPT models and ChatGPT functions.
 - **[ChatGPT API Wrapper (Unofficial)](https://github.com/transitive-bullshit/chatgpt-api)** – Reverse-engineered Node.js wrapper for ChatGPT web interface.
 - **[LangChain](https://www.langchain.com/)** – Framework to build apps with ChatGPT and other LLMs.

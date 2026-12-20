@@ -51,6 +51,7 @@ ChatGPT is an AI chatbot developed by OpenAI, based on large language models lik
 - **[Promptfoo](https://promptfoo.dev/)** – Evaluate and compare prompt performance programmatically.
 - **[Auto-GPT](https://github.com/Torantulino/Auto-GPT)** – Autonomous GPT-4 agent that chains thoughts using prompts.
 - **[AgentGPT](https://agentgpt.reworkd.ai/)** – Deploy autonomous AI agents directly in the browser.
+- **[ReMynd](https://remyndai.com)** – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## ChatGPT Apps & Clients
 

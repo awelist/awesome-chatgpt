@@ -57,6 +57,7 @@ ChatGPT is an AI chatbot developed by OpenAI, based on large language models lik
 - **[Raycast ChatGPT Extension](https://www.raycast.com/openai/chatgpt)** – ChatGPT integration in Raycast launcher.
 - **[ChatGPT Desktop App (Unofficial)](https://github.com/lencx/ChatGPT)** – Cross-platform desktop app for ChatGPT.
 - **[ChatGPT Writer](https://chatgptwriter.ai/)** – Compose emails and messages using ChatGPT from your browser.
+- **[Sofia](https://www.sofia-post.com/en/ai-agents)** – Draft and schedule social media posts in ChatGPT through a remote MCP connector.
 
 ## ChatGPT Use Cases
 

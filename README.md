@@ -51,6 +51,7 @@ ChatGPT is an AI chatbot developed by OpenAI, based on large language models lik
 - **[Promptfoo](https://promptfoo.dev/)** – Evaluate and compare prompt performance programmatically.
 - **[Auto-GPT](https://github.com/Torantulino/Auto-GPT)** – Autonomous GPT-4 agent that chains thoughts using prompts.
 - **[AgentGPT](https://agentgpt.reworkd.ai/)** – Deploy autonomous AI agents directly in the browser.
+- **[Shuka Planet](https://shukaplanet.com/en/)** – Compare daily-tracked market prices for ChatGPT Plus and other AI subscriptions, with delivery-type and warranty breakdowns, an API price index, and a cost calculator.
 
 ## ChatGPT Apps & Clients
 
